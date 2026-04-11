@@ -27,8 +27,11 @@ We believe the internet should be free, uncensored, and owned by its users. The 
 ## Reference
 
 - **[Internal Pages](Internal-Pages)** - All `ton://` routes: start, storage, settings, history, bookmarks, wallet, DNS
-- **[Architecture](Architecture)** - How the proxy, bridge, storage daemon, and ADNL tunnel connect
 - **[Settings](Settings)** - Full settings reference by category
+- **[HTTP 402 Payments](HTTP-402-Payments)** - x402 micropayment protocol, spending limits, payment flow
+- **[Bridge API](Bridge-API)** - WebSocket JSON-RPC namespaces, permissions, dApp integration
+- **[Wallet](Wallet)** - Key storage, encryption, auto-lock, send/receive, mnemonic management
+- **[Architecture](Architecture)** - How the proxy, bridge, storage daemon, and ADNL tunnel connect
 
 ---
 

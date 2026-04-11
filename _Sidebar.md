@@ -3,7 +3,6 @@
 
 **Getting Started**
 - [[Installation]]
-- [[Usage]]
 
 **Reference**
 - [[Settings]]

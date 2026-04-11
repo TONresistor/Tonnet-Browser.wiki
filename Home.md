@@ -7,7 +7,6 @@ Tonnet Browser is a native desktop browser for the TON Network. It resolves `.to
 ## Contents
 
 - [Installation](Installation)
-- [Usage](Usage)
 - [Settings](Settings)
 - [Internal Pages](Internal-Pages)
 - [Architecture](Architecture)

@@ -3,6 +3,8 @@
 
 **Getting Started**
 - [[Installation]]
+- [[Quick Start]]
+- [[FAQ]]
 
 **Reference**
 - [[Settings]]
@@ -11,7 +13,9 @@
 - [[Bridge API|Bridge-API]]
 - [[Wallet]]
 - [[ADNL Tunnel|ADNL-Tunnel]]
+- [[Glossary]]
 
 **Development**
 - [[Architecture]]
 - [[Building from Source|Building]]
+- [[Contributing]]
